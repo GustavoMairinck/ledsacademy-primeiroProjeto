@@ -1,10 +1,5 @@
 # Prova de Conceito – Curso de Git e GitHub
  
-**Aluno:** Gustavo Mairinck  
-**Curso:** Git e GitHub – LEDS Academy  
-**Data:** Junho de 2026
- 
----
  
 ## Objetivo
  
